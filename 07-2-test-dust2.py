@@ -26,7 +26,7 @@ def get_dust(city="서울"):
     temp = temp.split()
     result[temp[0]] = temp[1] # 위의 result에 추가!
     # print('result:', result)
-    return = result
+    return result
 
 get_dust()
 
