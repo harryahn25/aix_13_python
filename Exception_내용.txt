@@ -1,0 +1,6 @@
+Exception 약한 오류
+Error 강한 오류
+
+밤샘 1주일
+-> 기절 -> 깨움 -> 일어남 -> Exception
+-> 기절 -> 깨움 -> 사망 -> Error
